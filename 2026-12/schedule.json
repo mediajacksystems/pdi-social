@@ -1,5 +1,5 @@
 {
-  "note": "Generated from the Mac manifest. dueAt is Mountain time (Buffer account time zone). Dec 1 color research (v3): where an entry has previous_file, file is the -v3 version and must be used. D02-1, D05-1, D08-3 (full lime, navy type) were already compliant and keep their original files.",
+  "note": "Generated from the Mac manifest. dueAt is Mountain time (Buffer account time zone). Dec 1 color research (v3): where an entry has previous_file, file is the -v3 version and must be used. D02-1, D05-1 and D08-3 were full lime and were rebuilt as navy panels on Dec 1 (no full-lime backgrounds, Jack).",
   "posts": [
     {
       "id": "D01-1",
@@ -53,14 +53,15 @@
       "dueAt": "2026-12-02T06:30:00-07:00",
       "theme": "factoring",
       "type": "photo",
-      "file": "PDI-Dec-D02-1-factoring-photo.jpg",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D02-1-factoring-photo.jpg",
+      "file": "PDI-Dec-D02-1-factoring-photo-v3.jpg",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D02-1-factoring-photo-v3.jpg",
       "alt_text": "Lime graphic. A truck driver in a green jacket and cap stands beside a white truck cab. Text: Up to 97% advanced. Through our factoring partner. Same-day funding when you submit before 1:00 PM ET.",
       "captions": {
         "linkedin": "Up to 97% advanced. Through our factoring partner, funding is same day when you submit before 1:00 PM ET. Non-recourse factoring is a flat 2.95%. Learn more: https://pdi-industries.com/factoring?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D02-1",
         "instagram": "Up to 97% advanced through our factoring partner. Same-day funding when you submit before 1:00 PM ET. Link in bio.\n\n#freightfactoring #factoring #trucking #owneroperator #truckers #smallfleet #cashflow",
         "facebook": "Up to 97% advanced through our factoring partner. Same-day funding when you submit before 1:00 PM ET. https://pdi-industries.com/factoring?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D02-1"
-      }
+      },
+      "previous_file": "PDI-Dec-D02-1-factoring-photo.jpg"
     },
     {
       "id": "D02-2",
@@ -196,14 +197,15 @@
       "dueAt": "2026-12-05T06:30:00-07:00",
       "theme": "factoring",
       "type": "photo",
-      "file": "PDI-Dec-D05-1-factoring-photo.jpg",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D05-1-factoring-photo.jpg",
+      "file": "PDI-Dec-D05-1-factoring-photo-v3.jpg",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D05-1-factoring-photo-v3.jpg",
       "alt_text": "Lime graphic. A semi truck drives down a highway lined with autumn trees. Text: Same-day funding. Submit before 1:00 PM ET. Up to 97% advanced through our factoring partner.",
       "captions": {
         "linkedin": "Same-day funding is possible when you submit before 1:00 PM ET. Through our factoring partner, up to 97% is advanced. Learn more: https://pdi-industries.com/factoring?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D05-1",
         "instagram": "Same-day funding when you submit before 1:00 PM ET. Up to 97% advanced through our factoring partner. Link in bio.\n\n#freightfactoring #factoring #trucking #owneroperator #truckers #smallfleet #cashflow",
         "facebook": "Need cash today? Submit before 1:00 PM ET for same-day funding. Up to 97% advanced through our factoring partner. https://pdi-industries.com/factoring?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D05-1"
-      }
+      },
+      "previous_file": "PDI-Dec-D05-1-factoring-photo.jpg"
     },
     {
       "id": "D05-2",
@@ -371,14 +373,15 @@
       "dueAt": "2026-12-08T16:30:00-07:00",
       "theme": "dispatch",
       "type": "photo",
-      "file": "PDI-Dec-D08-3-dispatch-photo.jpg",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D08-3-dispatch-photo.jpg",
+      "file": "PDI-Dec-D08-3-dispatch-photo-v3.jpg",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D08-3-dispatch-photo-v3.jpg",
       "alt_text": "Lime graphic. A semi truck pulls a white dry van trailer around a bend in a tree-lined road. Text: Dry van loads, dispatched. 5% of weekly gross, only on the loads we dispatch.",
       "captions": {
         "linkedin": "Dry van loads, dispatched. PDI Transparent Dispatch is 5% of weekly gross, only on the loads we dispatch. Learn more: https://pdi-industries.com/dispatch?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D08-3",
         "instagram": "Dry van loads, dispatched. 5% of weekly gross, only on loads we dispatch. Link in bio.\n\n#truckdispatch #owneroperator #trucking #truckers #smallfleet #dryvan #reefer #flatbed",
         "facebook": "Running dry van? PDI Transparent Dispatch is 5% of weekly gross, only on loads we dispatch. https://pdi-industries.com/dispatch?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D08-3"
-      }
+      },
+      "previous_file": "PDI-Dec-D08-3-dispatch-photo.jpg"
     },
     {
       "id": "D09-1",
