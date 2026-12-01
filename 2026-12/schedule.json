@@ -1,5 +1,5 @@
 {
-  "note": "Generated from the Mac manifest. dueAt is Mountain time (Buffer account time zone).",
+  "note": "Generated from the Mac manifest. dueAt is Mountain time (Buffer account time zone). Dec 1 color research (v3): where an entry has previous_file, file is the -v3 version and must be used. D02-1, D05-1, D08-3 (full lime, navy type) were already compliant and keep their original files.",
   "posts": [
     {
       "id": "D01-1",
@@ -211,14 +211,15 @@
       "dueAt": "2026-12-05T11:00:00-07:00",
       "theme": "fuel card",
       "type": "video",
-      "file": "PDI-Dec-D05-2-fuelcard-video.mp4",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D05-2-fuelcard-video.mp4",
+      "file": "PDI-Dec-D05-2-fuelcard-video-v3.mp4",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D05-2-fuelcard-video-v3.mp4",
       "alt_text": "Video, 7.5 seconds, no sound. Close view of a driver's gloved hand holding a diesel nozzle in a semi truck fuel tank. Text: Fuel up, roll on. The PDI fuel card works at truck stops and about 200,000 gas stations.",
       "captions": {
         "linkedin": "Fuel up, roll on. One PDI fuel card works at truck stops and about 200,000 gas stations, for big rigs and box trucks. Learn more: https://pdi-industries.com/fuel-cards?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D05-2",
         "instagram": "Fuel up, roll on. The PDI fuel card works at truck stops and about 200,000 gas stations. Link in bio.\n\n#fuelcard #truckfuel #trucking #owneroperator #truckers #smallfleet",
         "facebook": "Fuel up, roll on. The PDI fuel card works at truck stops and about 200,000 gas stations. https://pdi-industries.com/fuel-cards?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D05-2"
-      }
+      },
+      "previous_file": "PDI-Dec-D05-2-fuelcard-video.mp4"
     },
     {
       "id": "D05-3",
@@ -226,14 +227,15 @@
       "dueAt": "2026-12-05T16:30:00-07:00",
       "theme": "dispatch",
       "type": "photo",
-      "file": "PDI-Dec-D05-3-dispatch-photo.jpg",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D05-3-dispatch-photo.jpg",
+      "file": "PDI-Dec-D05-3-dispatch-photo-v3.jpg",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D05-3-dispatch-photo-v3.jpg",
       "alt_text": "Navy graphic over a photo of a semi truck pulling an empty flatbed trailer on a highway. Text: Flatbed? We dispatch. PDI Transparent Dispatch. 5% of weekly gross, only on loads we dispatch.",
       "captions": {
         "linkedin": "Flatbed? We dispatch it. PDI Transparent Dispatch is 5% of weekly gross, only on the loads we dispatch. Dry van, reefer and flatbed only. Learn more: https://pdi-industries.com/dispatch?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D05-3",
         "instagram": "Flatbed, reefer or dry van, we dispatch it. 5% of weekly gross, only on loads we dispatch. Link in bio.\n\n#truckdispatch #owneroperator #trucking #truckers #smallfleet #dryvan #reefer #flatbed",
         "facebook": "Flatbed? We dispatch it. 5% of weekly gross, only on the loads PDI dispatches. https://pdi-industries.com/dispatch?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D05-3"
-      }
+      },
+      "previous_file": "PDI-Dec-D05-3-dispatch-photo.jpg"
     },
     {
       "id": "D06-1",
@@ -241,14 +243,15 @@
       "dueAt": "2026-12-06T06:30:00-07:00",
       "theme": "factoring",
       "type": "photo",
-      "file": "PDI-Dec-D06-1-factoring-photo.jpg",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D06-1-factoring-photo.jpg",
+      "file": "PDI-Dec-D06-1-factoring-photo-v3.jpg",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D06-1-factoring-photo-v3.jpg",
       "alt_text": "Navy graphic with a photo strip of a white semi truck on a highway near hills and water. Text: 2.95%. A flat rate for non-recourse factoring through our factoring partner.",
       "captions": {
         "linkedin": "2.95% is the flat rate for non-recourse factoring through our factoring partner. Up to 97% is advanced, with same-day funding when you submit before 1:00 PM ET. Learn more: https://pdi-industries.com/factoring?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D06-1",
         "instagram": "2.95%. A flat rate for non-recourse factoring through our factoring partner. Link in bio.\n\n#freightfactoring #factoring #trucking #owneroperator #truckers #smallfleet #cashflow",
         "facebook": "A flat 2.95% for non-recourse factoring, through our factoring partner. Up to 97% advanced. https://pdi-industries.com/factoring?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D06-1"
-      }
+      },
+      "previous_file": "PDI-Dec-D06-1-factoring-photo.jpg"
     },
     {
       "id": "D06-2",
@@ -256,14 +259,15 @@
       "dueAt": "2026-12-06T11:00:00-07:00",
       "theme": "fuel card",
       "type": "photo",
-      "file": "PDI-Dec-D06-2-fuelcard-photo.jpg",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D06-2-fuelcard-photo.jpg",
+      "file": "PDI-Dec-D06-2-fuelcard-photo-v3.jpg",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D06-2-fuelcard-photo-v3.jpg",
       "alt_text": "Navy graphic with a photo on the left of semi trucks parked under a truck stop canopy. Text: Fuel up at the truck stop. Or at about 200,000 gas stations. One PDI fuel card.",
       "captions": {
         "linkedin": "Fuel up at the truck stop, or at about 200,000 gas stations. One PDI fuel card, for big rigs and box trucks. Learn more: https://pdi-industries.com/fuel-cards?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D06-2",
         "instagram": "Truck stop or gas station, one PDI fuel card. About 200,000 gas stations plus truck stops. Link in bio.\n\n#fuelcard #truckfuel #trucking #owneroperator #truckers #smallfleet",
         "facebook": "Fuel up at the truck stop. Or at about 200,000 gas stations. One PDI fuel card. https://pdi-industries.com/fuel-cards?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D06-2"
-      }
+      },
+      "previous_file": "PDI-Dec-D06-2-fuelcard-photo.jpg"
     },
     {
       "id": "D06-3",
@@ -271,14 +275,15 @@
       "dueAt": "2026-12-06T16:30:00-07:00",
       "theme": "dispatch",
       "type": "video",
-      "file": "PDI-Dec-D06-3-dispatch-video.mp4",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D06-3-dispatch-video.mp4",
+      "file": "PDI-Dec-D06-3-dispatch-video-v3.mp4",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D06-3-dispatch-video-v3.mp4",
       "alt_text": "Video, 7.5 seconds, no sound. Aerial view of a red semi truck with a load parked near a yellow forklift at a loading area. Text: Stop chasing loads. PDI Transparent Dispatch. 5% of weekly gross, only on loads we dispatch.",
       "captions": {
         "linkedin": "Stop chasing loads. PDI Transparent Dispatch is 5% of weekly gross, charged only on the loads PDI dispatches. We cover dry van, reefer and flatbed. Learn more: https://pdi-industries.com/dispatch?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D06-3",
         "instagram": "Stop chasing loads. PDI Transparent Dispatch is 5% of weekly gross, only on the loads PDI dispatches. Link in bio.\n\n#truckdispatch #owneroperator #trucking #truckers #smallfleet #dryvan #reefer #flatbed",
         "facebook": "Stop chasing loads. PDI Transparent Dispatch is 5% of weekly gross, only on loads we dispatch. https://pdi-industries.com/dispatch?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D06-3"
-      }
+      },
+      "previous_file": "PDI-Dec-D06-3-dispatch-video.mp4"
     },
     {
       "id": "D07-1",
@@ -286,14 +291,15 @@
       "dueAt": "2026-12-07T06:30:00-07:00",
       "theme": "factoring",
       "type": "video",
-      "file": "PDI-Dec-D07-1-factoring-video.mp4",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D07-1-factoring-video.mp4",
+      "file": "PDI-Dec-D07-1-factoring-video-v3.mp4",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D07-1-factoring-video-v3.mp4",
       "alt_text": "Video, 7.5 seconds, no sound. Rear wheels of a semi trailer with a blue container rolling down a desert highway at dusk. Text: Need cash now? Same-day funding when you submit before 1:00 PM ET.",
       "captions": {
         "linkedin": "Need cash now? Factoring through our factoring partner offers same-day funding when you submit before 1:00 PM ET. Learn more: https://pdi-industries.com/factoring?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D07-1",
         "instagram": "Need cash now? Same-day funding when you submit before 1:00 PM ET, through our factoring partner. Link in bio.\n\n#freightfactoring #factoring #trucking #owneroperator #truckers #smallfleet #cashflow",
         "facebook": "Need cash now? Same-day funding when you submit before 1:00 PM ET, through our factoring partner. https://pdi-industries.com/factoring?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D07-1"
-      }
+      },
+      "previous_file": "PDI-Dec-D07-1-factoring-video.mp4"
     },
     {
       "id": "D07-2",
@@ -301,14 +307,15 @@
       "dueAt": "2026-12-07T11:00:00-07:00",
       "theme": "fuel card",
       "type": "photo",
-      "file": "PDI-Dec-D07-2-fuelcard-photo.jpg",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D07-2-fuelcard-photo.jpg",
+      "file": "PDI-Dec-D07-2-fuelcard-photo-v3.jpg",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D07-2-fuelcard-photo-v3.jpg",
       "alt_text": "Blue graphic over a photo of a diesel hose connected to a semi truck at a fuel stop. Text: Big rig or box truck? One PDI fuel card works for both.",
       "captions": {
         "linkedin": "Big rig or box truck? One PDI fuel card works for both, at truck stops and about 200,000 gas stations. Learn more: https://pdi-industries.com/fuel-cards?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D07-2",
         "instagram": "Big rig or box truck, one card. The PDI fuel card works at truck stops and about 200,000 gas stations. Link in bio.\n\n#fuelcard #truckfuel #trucking #owneroperator #truckers #smallfleet",
         "facebook": "Big rig or box truck? One PDI fuel card works for both. https://pdi-industries.com/fuel-cards?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D07-2"
-      }
+      },
+      "previous_file": "PDI-Dec-D07-2-fuelcard-photo.jpg"
     },
     {
       "id": "D07-3",
@@ -316,14 +323,15 @@
       "dueAt": "2026-12-07T16:30:00-07:00",
       "theme": "dispatch",
       "type": "photo",
-      "file": "PDI-Dec-D07-3-dispatch-photo.jpg",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D07-3-dispatch-photo.jpg",
+      "file": "PDI-Dec-D07-3-dispatch-photo-v3.jpg",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D07-3-dispatch-photo-v3.jpg",
       "alt_text": "Blue graphic with a photo of a white semi truck pulling a refrigerated trailer past a forested hillside. Text: Hauling reefer? PDI Transparent Dispatch is 5% of weekly gross, only on loads we dispatch.",
       "captions": {
         "linkedin": "Hauling reefer? PDI Transparent Dispatch is 5% of weekly gross, charged only on loads we dispatch. Learn more: https://pdi-industries.com/dispatch?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D07-3",
         "instagram": "Hauling reefer? We dispatch it. 5% of weekly gross, only on the loads we dispatch. Link in bio.\n\n#truckdispatch #owneroperator #trucking #truckers #smallfleet #dryvan #reefer #flatbed",
         "facebook": "Hauling reefer? PDI Transparent Dispatch is 5% of weekly gross, only on loads we dispatch. https://pdi-industries.com/dispatch?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D07-3"
-      }
+      },
+      "previous_file": "PDI-Dec-D07-3-dispatch-photo.jpg"
     },
     {
       "id": "D08-1",
@@ -331,14 +339,15 @@
       "dueAt": "2026-12-08T06:30:00-07:00",
       "theme": "factoring",
       "type": "photo",
-      "file": "PDI-Dec-D08-1-factoring-photo.jpg",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D08-1-factoring-photo.jpg",
+      "file": "PDI-Dec-D08-1-factoring-photo-v3.jpg",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D08-1-factoring-photo-v3.jpg",
       "alt_text": "Dark navy graphic. A red logging truck with a load of logs drives on a winding wet road. Text: Up to 97% advanced. Through our factoring partner. Flat 2.95% for non-recourse.",
       "captions": {
         "linkedin": "Up to 97% of the invoice advanced through our factoring partner. Non-recourse is a flat 2.95%. Learn more: https://pdi-industries.com/factoring?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D08-1",
         "instagram": "Up to 97% advanced through our factoring partner. Flat 2.95% for non-recourse. Link in bio.\n\n#freightfactoring #factoring #trucking #owneroperator #truckers #smallfleet #cashflow",
         "facebook": "Up to 97% advanced. Through our factoring partner, non-recourse is a flat 2.95%. https://pdi-industries.com/factoring?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D08-1"
-      }
+      },
+      "previous_file": "PDI-Dec-D08-1-factoring-photo.jpg"
     },
     {
       "id": "D08-2",
@@ -346,14 +355,15 @@
       "dueAt": "2026-12-08T11:00:00-07:00",
       "theme": "fuel card",
       "type": "video",
-      "file": "PDI-Dec-D08-2-fuelcard-video.mp4",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D08-2-fuelcard-video.mp4",
+      "file": "PDI-Dec-D08-2-fuelcard-video-v3.mp4",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D08-2-fuelcard-video-v3.mp4",
       "alt_text": "Video, 6.5 seconds, no sound. A worker's hand holds a yellow nozzle fueling a semi truck tank next to a large tire. Text: Where do you fuel? Truck stops and about 200,000 gas stations. One PDI fuel card.",
       "captions": {
         "linkedin": "Where do you fuel? Truck stops and about 200,000 gas stations. One PDI fuel card covers both. Learn more: https://pdi-industries.com/fuel-cards?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D08-2",
         "instagram": "Where do you fuel? Truck stops and about 200,000 gas stations. One PDI fuel card. Link in bio.\n\n#fuelcard #truckfuel #trucking #owneroperator #truckers #smallfleet",
         "facebook": "Where do you fuel? Truck stops and about 200,000 gas stations. One PDI fuel card. https://pdi-industries.com/fuel-cards?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D08-2"
-      }
+      },
+      "previous_file": "PDI-Dec-D08-2-fuelcard-video.mp4"
     },
     {
       "id": "D08-3",
@@ -376,14 +386,15 @@
       "dueAt": "2026-12-09T06:30:00-07:00",
       "theme": "factoring",
       "type": "photo",
-      "file": "PDI-Dec-D09-1-factoring-photo.jpg",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D09-1-factoring-photo.jpg",
+      "file": "PDI-Dec-D09-1-factoring-photo-v3.jpg",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D09-1-factoring-photo-v3.jpg",
       "alt_text": "Blue graphic with a photo on the left of trucks on a highway at dusk. Text: Submit by 1:00 PM ET. Funded the same day. Up to 97% advanced through our factoring partner.",
       "captions": {
         "linkedin": "Submit your invoice before 1:00 PM ET and funding can land the same day. Up to 97% is advanced through our factoring partner. Learn more: https://pdi-industries.com/factoring?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D09-1",
         "instagram": "Submit by 1:00 PM ET for same-day funding. Up to 97% advanced through our factoring partner. Link in bio.\n\n#freightfactoring #factoring #trucking #owneroperator #truckers #smallfleet #cashflow",
         "facebook": "Submit by 1:00 PM ET and get funded the same day. Up to 97% advanced through our factoring partner. https://pdi-industries.com/factoring?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D09-1"
-      }
+      },
+      "previous_file": "PDI-Dec-D09-1-factoring-photo.jpg"
     },
     {
       "id": "D09-2",
@@ -391,14 +402,15 @@
       "dueAt": "2026-12-09T11:00:00-07:00",
       "theme": "fuel card",
       "type": "photo",
-      "file": "PDI-Dec-D09-2-fuelcard-photo.jpg",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D09-2-fuelcard-photo.jpg",
+      "file": "PDI-Dec-D09-2-fuelcard-photo-v3.jpg",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D09-2-fuelcard-photo-v3.jpg",
       "alt_text": "Navy graphic with a photo strip of white, blue and red semi trucks parked at a truck stop. Text: 200,000. About 200,000 gas stations, plus truck stops. That is where the PDI fuel card works.",
       "captions": {
         "linkedin": "About 200,000 gas stations, plus truck stops. That is where the PDI fuel card works. Learn more: https://pdi-industries.com/fuel-cards?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D09-2",
         "instagram": "About 200,000 gas stations plus truck stops. That is where the PDI fuel card works. Link in bio.\n\n#fuelcard #truckfuel #trucking #owneroperator #truckers #smallfleet",
         "facebook": "About 200,000 gas stations, plus truck stops. One PDI fuel card. https://pdi-industries.com/fuel-cards?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D09-2"
-      }
+      },
+      "previous_file": "PDI-Dec-D09-2-fuelcard-photo.jpg"
     },
     {
       "id": "D09-3",
@@ -406,14 +418,15 @@
       "dueAt": "2026-12-09T16:30:00-07:00",
       "theme": "dispatch",
       "type": "video",
-      "file": "PDI-Dec-D09-3-dispatch-video.mp4",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D09-3-dispatch-video.mp4",
+      "file": "PDI-Dec-D09-3-dispatch-video-v3.mp4",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D09-3-dispatch-video-v3.mp4",
       "alt_text": "Video, 7.5 seconds, no sound. Aerial view of a blue semi truck pulling a white dry van trailer on a US highway. Text: Dry van, reefer, flatbed. 5% of weekly gross, only on loads we dispatch.",
       "captions": {
         "linkedin": "Dry van, reefer, flatbed. PDI Transparent Dispatch is 5% of weekly gross, and you pay it only on the loads PDI dispatches. Learn more: https://pdi-industries.com/dispatch?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D09-3",
         "instagram": "Dry van, reefer, flatbed. PDI Transparent Dispatch is 5% of weekly gross, only on the loads PDI dispatches. Link in bio.\n\n#truckdispatch #owneroperator #trucking #truckers #smallfleet #dryvan #reefer #flatbed",
         "facebook": "Dry van, reefer, flatbed. PDI Transparent Dispatch is 5% of weekly gross, only on loads we dispatch. https://pdi-industries.com/dispatch?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D09-3"
-      }
+      },
+      "previous_file": "PDI-Dec-D09-3-dispatch-video.mp4"
     },
     {
       "id": "D10-1",
@@ -421,14 +434,15 @@
       "dueAt": "2026-12-10T06:30:00-07:00",
       "theme": "factoring",
       "type": "video",
-      "file": "PDI-Dec-D10-1-factoring-video.mp4",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D10-1-factoring-video.mp4",
+      "file": "PDI-Dec-D10-1-factoring-video-v3.mp4",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D10-1-factoring-video-v3.mp4",
       "alt_text": "Video, 7.5 seconds, no sound. A truck driver in sunglasses steers a semi truck, seen from inside the cab. Text: No guessing the fee. Non-recourse factoring is a flat 2.95% through our factoring partner.",
       "captions": {
         "linkedin": "No guessing the fee. Non-recourse factoring through our factoring partner is a flat 2.95%. Learn more: https://pdi-industries.com/factoring?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D10-1",
         "instagram": "No guessing the fee. Non-recourse factoring is a flat 2.95% through our factoring partner. Link in bio.\n\n#freightfactoring #factoring #trucking #owneroperator #truckers #smallfleet #cashflow",
         "facebook": "No guessing the fee. Non-recourse factoring is a flat 2.95% through our factoring partner. https://pdi-industries.com/factoring?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D10-1"
-      }
+      },
+      "previous_file": "PDI-Dec-D10-1-factoring-video.mp4"
     },
     {
       "id": "D10-2",
@@ -436,14 +450,15 @@
       "dueAt": "2026-12-10T11:00:00-07:00",
       "theme": "fuel card",
       "type": "photo",
-      "file": "PDI-Dec-D10-2-fuelcard-photo.jpg",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D10-2-fuelcard-photo.jpg",
+      "file": "PDI-Dec-D10-2-fuelcard-photo-v3.jpg",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D10-2-fuelcard-photo-v3.jpg",
       "alt_text": "Dark navy graphic with a photo of a driver in gloves holding a red fuel nozzle beside a truck wheel. Text: One card at the pump. Truck stops and about 200,000 gas stations. Big rigs and box trucks.",
       "captions": {
         "linkedin": "One card at the pump. The PDI fuel card works at truck stops and about 200,000 gas stations, for big rigs and box trucks. Learn more: https://pdi-industries.com/fuel-cards?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D10-2",
         "instagram": "One card at the pump. Truck stops and about 200,000 gas stations. Big rigs and box trucks. Link in bio.\n\n#fuelcard #truckfuel #trucking #owneroperator #truckers #smallfleet",
         "facebook": "One card at the pump. Truck stops and about 200,000 gas stations, for big rigs and box trucks. https://pdi-industries.com/fuel-cards?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D10-2"
-      }
+      },
+      "previous_file": "PDI-Dec-D10-2-fuelcard-photo.jpg"
     },
     {
       "id": "D10-3",
@@ -451,14 +466,15 @@
       "dueAt": "2026-12-10T16:30:00-07:00",
       "theme": "dispatch",
       "type": "photo",
-      "file": "PDI-Dec-D10-3-dispatch-photo.jpg",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D10-3-dispatch-photo.jpg",
+      "file": "PDI-Dec-D10-3-dispatch-photo-v3.jpg",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D10-3-dispatch-photo-v3.jpg",
       "alt_text": "Dark navy graphic over a photo of a truck driver in a plaid shirt looking out through the cab window. Text: Keep rolling. PDI Transparent Dispatch. 5% of weekly gross. Dry van, reefer and flatbed.",
       "captions": {
         "linkedin": "Keep rolling. PDI Transparent Dispatch is 5% of weekly gross for dry van, reefer and flatbed, charged only on the loads PDI dispatches. Learn more: https://pdi-industries.com/dispatch?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D10-3",
         "instagram": "Keep rolling. 5% of weekly gross, only on loads we dispatch. Dry van, reefer and flatbed. Link in bio.\n\n#truckdispatch #owneroperator #trucking #truckers #smallfleet #dryvan #reefer #flatbed",
         "facebook": "Keep rolling. Transparent Dispatch is 5% of weekly gross, only on the loads we dispatch. https://pdi-industries.com/dispatch?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D10-3"
-      }
+      },
+      "previous_file": "PDI-Dec-D10-3-dispatch-photo.jpg"
     }
   ]
 }
