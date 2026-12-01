@@ -37,14 +37,15 @@
       "dueAt": "2026-12-01T16:30:00-07:00",
       "theme": "fuel card",
       "type": "photo",
-      "file": "PDI-Dec-D01-3-fuelcard-photo.jpg",
-      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D01-3-fuelcard-photo.jpg",
+      "file": "PDI-Dec-D01-3-fuelcard-photo-v3.jpg",
+      "url": "https://raw.githubusercontent.com/mediajacksystems/pdi-social/main/2026-12/PDI-Dec-D01-3-fuelcard-photo-v3.jpg",
       "alt_text": "Navy graphic. A red semi truck parked under a fuel canopy at a truck stop under a blue sky. Text: Fuel up where you stop. The PDI fuel card works at truck stops and about 200,000 gas stations.",
       "captions": {
         "linkedin": "Fuel up where you stop. The PDI fuel card works at truck stops and about 200,000 gas stations. It is part of our freight platform for owner-operators and small fleets. Learn more: https://pdi-industries.com/fuel-cards?utm_source=linkedin&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D01-3",
         "instagram": "Fuel up where you stop. The PDI fuel card works at truck stops and about 200,000 gas stations. Link in bio.\n\n#fuelcard #truckfuel #trucking #owneroperator #truckers #smallfleet",
         "facebook": "Fuel up where you stop. The PDI fuel card works at truck stops and about 200,000 gas stations. https://pdi-industries.com/fuel-cards?utm_source=facebook&utm_medium=organic_social&utm_campaign=daily_posts&utm_content=D01-3"
-      }
+      },
+      "previous_file": "PDI-Dec-D01-3-fuelcard-photo.jpg"
     },
     {
       "id": "D02-1",
